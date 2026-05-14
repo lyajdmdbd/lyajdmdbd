@@ -1,37 +1,61 @@
-# Hi there, I'm Ainul Aleeya! 👋
-### 🚀 Creative Tech Enthusiast | UI/UX Designer | Full-Stack Explorer
+# 👋 Meow! I'm [Your Name]
+> **"Turning logic into art and coffee into code."** ☕✨
 
-[cite_start]I am a **Computing Technology** student at **College Vocational Balik Pulau** [cite: 34, 35] [cite_start]with a passion for building professional, modern, and high-aesthetic web applications. [cite_start]I love bridging the gap between clean code and global fashion-forward design[cite: 8].
+<p align="center">
+  <img src="your-profile-image.jpg" width="200" style="border-radius: 50%;" alt="Profile Picture">
+</p>
 
----
-
-## 🏆 Key Achievements
-* [cite_start]**Gold Medalist** – International Creative Innovation Idea Competition (ICIIC) for project **GENZHUB**.
-* [cite_start]**Google Certified** – Advanced Prompt Engineering & AI Productivity[cite: 22, 23, 24].
-* [cite_start]**Leadership** – Serving as the **President** of Pembimbing Rakan Siswa (PRS)[cite: 29].
-
----
-
-## 🛠️ Technical Toolkit
-* **Languages:** PHP, JavaScript, SQL.
-* **Frameworks/Stacks:** Laravel, Next.js, Supabase.
-* [cite_start]**Design:** UI/UX Design, Canva, Content Strategy[cite: 13, 18].
-* [cite_start]**Tools:** Git/GitHub, VS Code, Store Technology Systems[cite: 28, 32].
+![Status](https://img.shields.io/badge/Student-Computing_Technology-blue?style=for-the-badge&logo=google-chrome&logoColor=white)
+![Award](https://img.shields.io/badge/Award-Gold_ICIIC_2024-gold?style=for-the-badge&logo=target)
+![Vibe](https://img.shields.io/badge/Cat_Lover-Certified-ff69b4?style=for-the-badge&logo=ko-fi&logoColor=white)
 
 ---
 
-## 💼 What I'm Up To
-* [cite_start]🔭 **Interning:** Currently an **IT Support Intern** at **Fast Track Academy**[cite: 15, 16].
-* [cite_start]💻 **Current Project:** Developing a **Room Usage System** (Sistem Penggunaan Bilik) for digital operations[cite: 31].
-* [cite_start]💄 **Fun Fact:** I’m a fashion enthusiast who treats UI design like a makeup palette—everything has to be perfectly blended! [cite: 7, 8]
+## ✨ About Me
+I am a **Computing Technology** student at College Vocational Balik Pulau with a passion for building full-stack applications that aren't just functional, but **aesthetic**. I believe that great code should always be paired with stunning, user-centric design.
+
+🚀 **Career Goal:** My ultimate dream and goal is to build world-class technology as a software engineer at **Google**.
+
+### 🌿 Beyond the Screen (Lifestyle & Hobbies)
+When I'm not debugging or pushing code to GitHub, you'll probably find me romanticizing my life in these ways:
+
+* 📚 **Reading**: Deeply into classic literature and modern novels. I love stories that challenge my perspective.
+* ☕ **Cafe Hunting**: Exploring minimalist spaces with good coffee and better lighting for my next UI inspiration.
+* 💄 **Fashion & Makeup**: To me, styling an outfit or a makeup look is just another form of creative UI/UX.
+* 🚶 **Mindful Living**: Maintaining a balanced diet and daily walks to keep my mental and physical health in "Dark Mode".
+* 🧠 **Lifelong Learner**: Always hungry for new knowledge, whether it's a new framework or a new life skill.
+* 🐾 **Cat Enthusiast**: Because everything is better with a cat purring next to your laptop.
 
 ---
 
-## 📊 GitHub Stats
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=lyajdmdbd&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=lyajdmdbd&layout=compact&theme=tokyonight)
+## 🚀 Featured Project: Room Usage System
+> **Internship Project @ Fast Track Academy**
+
+A modern solution built to digitize room management, class scheduling, and session tracking with a high-tech aesthetic.
+
+### 📸 Project Preview
+<p align="center">
+  <img src="WhatsApp Image 2026-05-14 at 17.57.44.jpg" width="600" alt="Room Usage System UI">
+</p>
+
+### 🛠️ The Tech Stack
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+### 🌟 Highlight Features
+- **Premium Dark UI**: Designed for visual comfort and a professional "high-tech" look.
+- **Smart Booking Logic**: Handles recurring (permanent) bookings and prevents time clashes.
+- **Package Tracking**: Automatically displays "Mini Session" packages directly on the dashboard.
+- **Live Monitoring**: Real-time digital clock and live room-status indicators.
 
 ---
 
-## 📫 Connect with Me
-* [cite_start]**Phone:** [+60174495551] [cite: 3]
+## 📂 Project Navigation
+```bash
+├── 🏠 index.php       # The Main Dashboard Hub
+├── ⚙️ config.php      # Database & Environment Setup
+├── 🧠 functions.php   # Core Logic & Validation Engine
+├── 🎨 style.css       # Custom Aesthetic Styling
+└── 📦 save/update.php # Data Persistence Management
