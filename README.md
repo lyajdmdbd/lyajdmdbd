@@ -1,8 +1,8 @@
-# 👋 Meow! I'm [Your Name]
+# 👋 Meow! I'm Aleeya
 > **"Turning logic into art and coffee into code."** ☕✨
 
 <p align="center">
-  <img src="your-profile-image.jpg" width="200" style="border-radius: 50%;" alt="Profile Picture">
+  <img src="me.jpeg" width="200" style="border-radius: 50%;" alt="Profile Picture">
 </p>
 
 ![Status](https://img.shields.io/badge/Student-Computing_Technology-blue?style=for-the-badge&logo=google-chrome&logoColor=white)
@@ -35,7 +35,8 @@ A modern solution built to digitize room management, class scheduling, and sessi
 
 ### 📸 Project Preview
 <p align="center">
-  <img src="WhatsApp Image 2026-05-14 at 17.57.44.jpg" width="600" alt="Room Usage System UI">
+  <img src="homepage2.png" width="600" alt="Room Usage System UI">
+  <img src="room_booking.png" width="600" alt="Room Usage System UI">
 </p>
 
 ### 🛠️ The Tech Stack
